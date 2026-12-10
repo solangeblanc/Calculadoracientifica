@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Científica</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <main class="calculadora" aria-label="Calculadora científica">
+        <div class="barra-superior">
+            <button type="button" id="modo-angulo" class="btn-modo" title="Cambiar entre grados y radianes">DEG</button>
+            <span id="expresion" class="expresion" aria-live="polite"></span>
+        </div>
+
+        <div id="pantalla" class="pantalla" aria-live="polite">0</div>
+
+        <!-- Fila 1: Científicas avanzadas -->
+        <button type="button" class="btn btn-sci" data-fn="sin">sin</button>
+        <button type="button" class="btn btn-sci" data-fn="cos">cos</button>
+        <button type="button" class="btn btn-sci" data-fn="tan">tan</button>
+        <button type="button" class="btn btn-sci" data-fn="sqrt">√x</button>
+        <button type="button" class="btn btn-sci" data-fn="fact">n!</button>
+
+        <!-- Fila 2: Logaritmos y potencias -->
+        <button type="button" class="btn btn-sci" data-fn="log">log</button>
+        <button type="button" class="btn btn-sci" data-fn="ln">ln</button>
+        <button type="button" class="btn btn-sci" data-fn="sq">x²</button>
+        <button type="button" class="btn btn-sci" data-op="^">xʸ</button>
+        <button type="button" class="btn btn-sci" data-val="(">(</button>
+
+        <!-- Fila 3: Constantes y control -->
+        <button type="button" class="btn btn-sci" data-val="π">π</button>
+        <button type="button" class="btn btn-sci" data-val="e">e</button>
+        <button type="button" class="btn btn-sci" data-val=")">)</button>
+        <button type="button" id="borrar" class="btn btn-op" aria-label="Borrar último carácter">←</button>
+        <button type="button" id="c" class="btn btn-op" aria-label="Limpiar pantalla">C</button>
+
+        <!-- Fila 4 -->
+        <button type="button" class="btn" data-val="7">7</button>
+        <button type="button" class="btn" data-val="8">8</button>
+        <button type="button" class="btn" data-val="9">9</button>
+        <button type="button" class="btn btn-op" data-op="/">÷</button>
+        <button type="button" class="btn btn-sci" data-fn="pct">%</button>
+
+        <!-- Fila 5 -->
+        <button type="button" class="btn" data-val="4">4</button>
+        <button type="button" class="btn" data-val="5">5</button>
+        <button type="button" class="btn" data-val="6">6</button>
+        <button type="button" class="btn btn-op" data-op="*">×</button>
+        <button type="button" class="btn btn-sci" data-fn="sign">±</button>
+
+        <!-- Fila 6 -->
+        <button type="button" class="btn" data-val="1">1</button>
+        <button type="button" class="btn" data-val="2">2</button>
+        <button type="button" class="btn" data-val="3">3</button>
+        <button type="button" class="btn btn-op" data-op="-">-</button>
+        <button type="button" id="igual" class="btn btn-igual" data-action="igual">=</button>
+
+        <!-- Fila 7 -->
+        <button type="button" id="cero" class="btn" data-val="0">0</button>
+        <button type="button" class="btn" data-val=".">.</button>
+        <button type="button" class="btn btn-op" data-op="+">+</button>
+    </main>
+
+    <script src="./main.js"></script>
+</body>
+</html>

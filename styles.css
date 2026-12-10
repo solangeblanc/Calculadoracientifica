@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #f4f4f8;
+    display: grid;
+    place-items: center;
+    padding: 1rem;
+}
+
+.calculadora {
+    background-color: darkslateblue;
+    color: aliceblue;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    width: 440px;
+    max-width: 100%;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    gap: 0.5rem;
+    box-shadow: 0 14px 32px rgba(24, 16, 66, 0.28);
+}
+
+.barra-superior {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    min-height: 1.75rem;
+}
+
+.btn-modo {
+    background-color: indigo;
+    color: aliceblue;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 0.4rem;
+    padding: 0.25rem 0.65rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.btn-modo:hover {
+    background-color: blueviolet;
+}
+
+.expresion {
+    color: #d8c8ff;
+    font-size: 0.85rem;
+    font-family: monospace;
+    text-align: right;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.pantalla {
+    grid-column: 1 / -1;
+    padding: 1rem 1.25rem;
+    background-color: indigo;
+    font-size: 2rem;
+    text-align: right;
+    border-radius: 0.5rem;
+    margin-bottom: 0.5rem;
+    font-family: monospace;
+    font-weight: 600;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+.btn {
+    background-color: blueviolet;
+    color: aliceblue;
+    border: 0;
+    padding: 1rem 0.4rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: transform 0.08s ease, background-color 0.15s ease;
+}
+
+.btn:hover {
+    background-color: #7b2cbf;
+}
+
+.btn:active {
+    transform: scale(0.96);
+}
+
+.btn-sci {
+    background-color: #4a2c8a;
+    font-size: 0.92rem;
+}
+
+.btn-sci:hover {
+    background-color: #5e39ad;
+}
+
+.btn-op {
+    background-color: #3a0ca3;
+    font-weight: 600;
+}
+
+.btn-op:hover {
+    background-color: #480ca8;
+}
+
+#cero {
+    grid-column: span 2;
+}
+
+#igual {
+    grid-row: span 2;
+    background-color: #560bad;
+    font-size: 1.35rem;
+    font-weight: 700;
+}
+
+#igual:hover {
+    background-color: #7209b7;
+}
